@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyntaxShell</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar-container">
+    <div class="navbar">
+        <div class="logo"><span>✱</span> SyntaxShell</div>
+        
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#demo">Demo</a></li>
+            <li><a href="#how-it-works">Process</a></li>
+        </ul>
+
+        <div class="nav-auth-group">
+            <button class="nav-login" onclick="openModal('login')">Log In</button>
+            <button class="nav-signup" onclick="openModal('signup')">Sign Up</button>
+        </div>
+    </div>
+</nav>
+
+    <section class="hero">
+        <div class="glow-bg">
+            <div class="blob blob-purple"></div>
+            <div class="blob blob-blue"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="trust-indicators">
+                <span>Project-Based Learning</span>
+                <span class="dot">•</span>
+                <span>Collaborative Teams</span>
+                <span class="dot">•</span>
+                <span>Developer-Focused</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Build <span class="highlight">Real Projects</span> <br>with SyntaxShell
+            </h1>
+
+            <p class="hero-subtext">
+                Practice coding, collaborate with teams, and level up your developer skills with hands-on projects.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="#" class="cta-primary">Get Started</a>
+                <a href="#" class="cta-secondary">Log In</a>
+            </div>
+        </div>
+    </section>
+
+<section class="features-section">
+    <div class="features-header">
+        <p class="section-badge">Platform Capabilities</p>
+        <h2 class="section-title">Built for the next generation of developers.</h2>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon"><span></span></div>
+            <h3>Collaborative IDE</h3>
+            <p>Code together in real-time with our integrated, multi-language editor. No setup required.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon"><span></span></div>
+            <h3>AI Debugging</h3>
+            <p>An AI-driven companion that suggests resources, helps debug logic, and optimizes your workflow.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon"><span></span></div>
+            <h3>Instant Team-Up</h3>
+            <p>Find developers that match your skill set and form high-performance teams in seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon"><span></span></div>
+            <h3>Global Rankings</h3>
+            <p>Prove your skills. Get ranked based on collaboration, performance, and timely delivery.</p>
+        </div>
+    </div>
+</section>
+
+<section class="demo-section">
+    <div class="section-intro">
+        <p class="section-tag">Hands-on Experience</p>
+        <h2 class="section-heading">Collaborate in Real-Time.</h2>
+    </div>
+
+    <div class="demo-container">
+        <div class="demo-sidebar">
+            <div class="sidebar-header">
+                <h3>Team Chat</h3>
+                <div class="status-dots">
+                    <span class="dot-v"></span>
+                    <span class="dot-c"></span>
+                </div>
+            </div>
+            <div class="chat-area">
+                <div class="chat-bubble alex">
+                    <p class="sender">Alex Johnson <span>2 min ago</span></p>
+                    <p class="text">Let's implement the authentication flow next. I've set up the basic structure.</p>
+                </div>
+                <div class="chat-bubble me">
+                    <p class="sender">You <span>Just now</span></p>
+                    <p class="text">Sounds good! I'll handle the frontend validation.</p>
+                </div>
+            </div>
+            <div class="comm-tools">
+                <button class="tool-btn">🎤 Voice</button>
+                <button class="tool-btn">📹 Video</button>
+            </div>
+        </div>
+
+        <div class="demo-main">
+            <div class="editor-header">
+                <div class="window-controls">
+                    <span></span><span></span><span></span>
+                </div>
+                <p class="file-name">auth-service.js</p>
+            </div>
+            <div class="editor-content">
+                <pre><code><span class="keyword">async function</span> <span class="function">validateUser</span>(user) {
+  <span class="comment">// Real-time collaboration active</span>
+  <span class="keyword">if</span> (!user.email) {
+    <span class="keyword">throw new</span> <span class="type">Error</span>(<span class="string">"Email is required"</span>);
+  }
+  <span class="keyword">return await</span> db.<span class="function">save</span>(user);
+}</code></pre>
+                <div class="cursor-label">Alex is typing...</div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="how-it-works" class="process-section">
+    <div class="section-intro">
+        <p class="section-tag">The Roadmap</p>
+        <h2 class="section-heading">Your path to mastery.</h2>
+    </div>
+
+    <div class="process-steps">
+        <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+                <h3>Create Your Profile</h3>
+                <p>Set up your profile and select the skills you want to develop or improve.</p>
+            </div>
+            <div class="step-line"></div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+                <h3>Join a Project Team</h3>
+                <p>Find a project that matches your interests and skill level, and join a team of like-minded learners.</p>
+            </div>
+            <div class="step-line"></div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+                <h3>Learn & Collaborate</h3>
+                <p>Work on real projects, receive feedback, and track your progress as you build your portfolio.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="portfolio-impact" class="impact-section">
+    <div class="section-intro">
+        <p class="section-tag">Career Impact</p>
+        <h2 class="section-heading">Turn Practice into <br>Professional Proof.</h2>
+    </div>
+
+    <div class="impact-container">
+        <div class="impact-visual">
+            <div class="skill-card">
+                <div class="skill-header">
+                    <h4>Skill Profile</h4>
+                    <span class="rank-badge">Top 5% Team Player</span>
+                </div>
+                <div class="skill-bars">
+                    <div class="bar-item">
+                        <label>Collaboration</label>
+                        <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                        <label>Architecture</label>
+                        <div class="bar"><div class="fill" style="width: 75%;"></div></div>
+                    </div>
+                    <div class="bar-item">
+                        <label>Problem Solving</label>
+                        <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="impact-text">
+            <div class="impact-item">
+                <div class="impact-icon">🏅</div>
+                <div>
+                    <h3>Performance-Based Ranking</h3>
+                    <p>Gain credibility with a system that tracks your contribution and teamwork efficiency.</p>
+                </div>
+            </div>
+            <div class="impact-item">
+                <div class="impact-icon">💼</div>
+                <div>
+                    <h3>Real-World Ready</h3>
+                    <p>Develop communication and decision-making skills essential for industry-standard development.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="global-section">
+    <div class="section-intro">
+        <p class="section-tag">Global Network</p>
+        <h2 class="section-heading">Connect from Anywhere. <br>Build for Everywhere.</h2>
+    </div>
+
+    <div class="network-container">
+        <div class="map-visual">
+            <div class="node node-1"></div>
+            <div class="node node-2"></div>
+            <div class="node node-3"></div>
+            <div class="node node-4"></div>
+            <div class="pulse-ring"></div>
+        </div>
+
+        <div class="network-stats">
+            <div class="stat-item">
+                <h4>50+</h4>
+                <p>Countries Represented</p>
+            </div>
+            <div class="stat-item">
+                <h4>1,200+</h4>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h4>24/7</h4>
+                <p>Active Collaboration</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="faq" class="faq-section">
+    <div class="section-intro">
+        <p class="section-tag">Common Questions</p>
+        <h2 class="section-heading">Everything you need <br>to know.</h2>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-item">
+            <button class="faq-question">
+                Is SyntaxShell free to use for beginners?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Yes! Our basic tier is free for learners. You can join public project teams and use the Cloud IDE at no cost.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How does the AI assistance work?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Our AI is integrated directly into the editor. It provides real-time debugging suggestions, resource links, and code reviews based on your project goals.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I use SyntaxShell to build a professional portfolio?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Absolutely. Every project you complete is tracked and can be shared with potential employers as proof of your collaborative and technical skills.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="modal-overlay" id="authModal">
+    <div class="modal-content compact">
+        <button class="close-modal" id="closeModal">&times;</button>
+        
+        <div class="auth-header">
+            <h2 id="authTitle">Welcome to Shell</h2>
+            <p>Connect and build with the best.</p>
+        </div>
+
+        <div class="social-row">
+            <button class="social-btn mini"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub"></button>
+            <button class="social-btn mini"><img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google"></button>
+        </div>
+
+        <div class="separator"><span>OR EMAIL</span></div>
+
+        <form id="authForm" class="condensed-form">
+            <div class="input-field" id="nameField">
+                <input type="text" placeholder="Name">
+            </div>
+            <div class="input-field">
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-field">
+                <input type="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn-auth">Continue</button>
+        </form>
+
+        <div class="auth-footer">
+    <p class="auth-footer-text">
+        <span id="instructionText">Already have an account?</span> 
+        <button type="button" id="switchAuth">Log In</button>
+    </p>
+</div>
+    </div>
+</div>
+<footer class="footer-section">
+    <div class="marquee-container">
+        <p class="marquee-title">Supports your favorite tech stacks</p>
+        <div class="marquee-content">
+            <div class="marquee-track">
+                <span>React</span>
+                <span>Python</span>
+                <span>Node.js</span>
+                <span>TypeScript</span>
+                <span>Docker</span>
+                <span>Next.js</span>
+                <span>PostgreSQL</span>
+                <span>Tailwind</span>
+                <span>React</span>
+                <span>Python</span>
+                <span>Node.js</span>
+                <span>TypeScript</span>
+                <span>Docker</span>
+                <span>Next.js</span>
+                <span>PostgreSQL</span>
+                <span>Tailwind</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-main">
+        <div class="footer-brand">
+            <div class="logo"><span>✱</span> SyntaxShell</div>
+            <p>Elevating global collaboration through project-based learning.</p>
+        </div>
+        
+        <div class="footer-links">
+            <div class="link-group">
+                <h4>Product</h4>
+                <a href="#">Features</a>
+                <a href="#">Roadmap</a>
+                <a href="#">IDE</a>
+            </div>
+            <div class="link-group">
+                <h4>Community</h4>
+                <a href="#">Discord</a>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SyntaxShell. Built for the next generation of developers.</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
